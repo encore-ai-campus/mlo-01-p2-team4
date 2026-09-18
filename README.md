@@ -133,7 +133,7 @@
 
 ### 11. PPT 링크
 
-PPT 링크 : 추후 첨부 예정
+https://docs.google.com/presentation/d/1c4EKc88mxaDk76S-N1UsMJUoCP3qsrAViqJwN7JnQcI/edit?usp=sharing
 
 ## 12. 현재 Atlas/Silver/MySQL 통합 파이프라인
 
